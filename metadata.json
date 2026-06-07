@@ -1,0 +1,6 @@
+{
+  "name": "LogStudy",
+  "description": "Plataforma de estudos inteligente com edital, simulados, cronômetro e análises estatísticas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

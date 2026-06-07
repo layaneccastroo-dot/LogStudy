@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom Scrollbar styling for dark-theme study stats */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+@keyframes blackFlashGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px 5px rgba(239, 68, 68, 0.75), 0 0 25px 8px rgba(0, 0, 0, 0.95), inset 0 0 10px rgba(0, 0, 0, 1);
+    border-color: #ef4444;
+  }
+  50% {
+    box-shadow: 0 0 28px 12px rgba(220, 38, 38, 0.95), 0 0 45px 18px rgba(0, 0, 0, 1), inset 0 0 12px rgba(0, 0, 0, 1);
+    border-color: #7f1d1d;
+  }
+}
+
+@keyframes gojoInfinityGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px 5px rgba(6, 182, 212, 0.75), 0 0 25px 8px rgba(14, 165, 233, 0.5), inset 0 0 10px rgba(0, 0, 0, 1);
+    border-color: #06b6d4;
+  }
+  50% {
+    box-shadow: 0 0 28px 12px rgba(34, 211, 238, 0.95), 0 0 45px 18px rgba(14, 165, 233, 0.8), inset 0 0 12px rgba(0, 0, 0, 1);
+    border-color: #22d3ee;
+  }
+}
+
+@keyframes sukunaDismantleGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px 5px rgba(219, 39, 119, 0.75), 0 0 25px 8px rgba(136, 19, 55, 0.5), inset 0 0 10px rgba(0, 0, 0, 1);
+    border-color: #db2777;
+  }
+  50% {
+    box-shadow: 0 0 28px 12px rgba(244, 63, 94, 0.95), 0 0 45px 18px rgba(136, 19, 55, 0.8), inset 0 0 12px rgba(0, 0, 0, 1);
+    border-color: #f43f5e;
+  }
+}
+
+@keyframes yutaCopyGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px 5px rgba(255, 255, 255, 0.8), 0 0 25px 8px rgba(20, 184, 166, 0.4), inset 0 0 10px rgba(0, 0, 0, 1);
+    border-color: #ffffff;
+  }
+  50% {
+    box-shadow: 0 0 28px 12px rgba(226, 232, 240, 0.95), 0 0 45px 18px rgba(45, 212, 191, 0.7), inset 0 0 12px rgba(0, 0, 0, 1);
+    border-color: #cbd5e1;
+  }
+}
+
+@keyframes nanamiRatioGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px 5px rgba(234, 179, 8, 0.75), 0 0 25px 8px rgba(202, 138, 4, 0.5), inset 0 0 10px rgba(0, 0, 0, 1);
+    border-color: #eab308;
+  }
+  50% {
+    box-shadow: 0 0 28px 12px rgba(250, 204, 21, 0.95), 0 0 45px 18px rgba(161, 98, 7, 0.8), inset 0 0 12px rgba(0, 0, 0, 1);
+    border-color: #facc15;
+  }
+}
+
+@keyframes tojiBruteGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px 4px rgba(47, 62, 70, 0.75), 0 0 20px 6px rgba(75, 85, 99, 0.5), inset 0 0 10px rgba(0, 0, 0, 1);
+    border-color: #2f3e46;
+  }
+  50% {
+    box-shadow: 0 0 22px 8px rgba(53, 79, 82, 0.95), 0 0 30px 10px rgba(55, 65, 81, 0.8), inset 0 0 11px rgba(0, 0, 0, 1);
+    border-color: #354f52;
+  }
+}
+
+.animate-black-flash {
+  animation: blackFlashGlow 1.8s infinite ease-in-out;
+}
+
+.animate-gojo-infinity {
+  animation: gojoInfinityGlow 2s infinite ease-in-out;
+}
+
+.animate-sukuna-cut {
+  animation: sukunaDismantleGlow 2s infinite ease-in-out;
+}
+
+.animate-yuta-copy {
+  animation: yutaCopyGlow 2.2s infinite ease-in-out;
+}
+
+.animate-nanami-ratio {
+  animation: nanamiRatioGlow 1.9s infinite ease-in-out;
+}
+
+.animate-toji-brute {
+  animation: tojiBruteGlow 2.4s infinite ease-in-out;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b; 
+}
+ 
+::-webkit-scrollbar-thumb {
+  background: #27272a; 
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46; 
+}
